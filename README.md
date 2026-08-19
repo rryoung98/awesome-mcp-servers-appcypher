@@ -443,6 +443,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Provides real-time translation of text, documents, and content between multiple languages.
 
+- [declaude](https://github.com/tenkenco/declaude) - Rewrites AI assistant voice into plain English. Sycophantic openers, hedging filler and padded phrasing go; meaning, code blocks, names and numbers stay. Remote server with OAuth sign-in, running an open-weights model
 - <img src="https://laratranslate.com/favicon.ico" height="14"/> [Lara](https://github.com/translated/lara-mcp)<sup><sup>⭐</sup></sup> - MCP Server for Lara Translate API, enabling powerful translation capabilities with support for language detection and context-aware translations
 
 <br />
